@@ -1,0 +1,5 @@
+train: D:/projet tlili/Balloon/train/images
+val: D:/projet tlili/Balloon/valid/images
+
+nc: 1
+names: ['balloon']

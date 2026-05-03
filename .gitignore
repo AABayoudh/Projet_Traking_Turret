@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+.env
+env/
+.env*
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Training outputs and temporary YOLO artifacts
+**/runs/
+**/exp*/
+**/train/
+**/detect/
+**/val/
+
+# Large temporary files and logs
+*.log
+*.tmp
+*.temp
+*.cache
+**/cache/
+**/tmp/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Visual Studio Code
+.vscode/
+
+# Ignore PyCharm project files
+.idea/
+
+# Keep model files (.pt/.onnx) tracked if you want to push them.
+# Do not add *.pt or *.onnx here unless you want to ignore model weights.

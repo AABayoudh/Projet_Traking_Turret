@@ -1,0 +1,6 @@
+train: D:\Cycle d'Ingénieur\S2\projet tlili\Balloon\train
+val: D:\Cycle d'Ingénieur\S2\projet tlili\Balloon\valid
+test: D:\Cycle d'Ingénieur\S2\projet tlili
+
+nc: 1
+names: ['balloon']
